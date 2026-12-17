@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="emerald">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مشكاة الهدى | Mishkat Al-Huda</title>
+<meta name="description" content="منصة إسلامية شاملة: المصحف الشريف بطبعة مجمع الملك فهد مع التفسير والترجمات والتلاوات، المتون العلمية، صفة الصلاة والعمرة والحج مع محاكاة ثلاثية الأبعاد، مواقيت الصلاة والقبلة، اختبار الحفظ الصوتي، الفتاوى، الأذكار، الزكاة والختمة.">
+<meta name="theme-color" content="#0c3b2e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;800&family=El+Messiri:wght@500;700&family=Lateef:wght@400;600&family=Markazi+Text:wght@400;600&family=Noto+Kufi+Arabic:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Reem+Kufi:wght@500;700&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@400;500;700&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/main.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#view">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
+  <a class="brand" href="#home">
+    <svg class="lamp" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-lamp"/></svg>
+    <span><b data-i18n="appName">مشكاة الهدى</b><small data-i18n="tagline">منصة إسلامية موثوقة للقرآن والسنة والعبادات</small></span>
+  </a>
+  <div class="top-actions">
+    <span class="today-date" id="todayDate"></span>
+    <button class="icon-btn" id="focusBtn" title="وضع التركيز" aria-label="وضع التركيز">◎</button>
+    <button class="icon-btn" id="settingsBtn" title="الإعدادات" aria-label="الإعدادات">⚙</button>
+  </div>
+</header>
+
+<nav class="sidenav" id="sidenav" aria-label="الأقسام"></nav>
+<div class="nav-scrim" id="navScrim"></div>
+
+<main id="view" tabindex="-1">
+  <div class="boot"><svg viewBox="0 0 48 48" class="lamp big"><use href="#i-lamp"/></svg><p>مشكاة الهدى…</p></div>
+</main>
+
+<!-- لوحة الإعدادات السريعة -->
+<aside class="settings" id="settings" aria-hidden="true" aria-label="الإعدادات"></aside>
+
+<!-- شريط المشغل الصوتي العام -->
+<div class="player" id="player" hidden></div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-lamp" viewBox="0 0 48 48">
+      <path d="M24 3c3 4 3 7 0 10-3-3-3-6 0-10z" fill="var(--accent)"/>
+      <path d="M12 20h24l-3 14H15z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M17 20c0-4 3-7 7-7s7 3 7 7" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M9 38h30M14 44h20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="24" cy="27" r="3.4" fill="var(--accent)"/>
+    </symbol>
+    <pattern id="girih" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0l8.8 21.2L60 30l-21.2 8.8L30 60l-8.8-21.2L0 30l21.2-8.8z" fill="none" stroke="currentColor" stroke-width="1"/>
+      <path d="M30 12l5.2 12.8L48 30l-12.8 5.2L30 48l-5.2-12.8L12 30l12.8-5.2z" fill="none" stroke="currentColor" stroke-width=".8"/>
+      <circle cx="30" cy="30" r="3" fill="none" stroke="currentColor" stroke-width=".8"/>
+    </pattern>
+  </defs>
+</svg>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
